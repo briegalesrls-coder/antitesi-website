@@ -6,10 +6,12 @@ from html import escape as e
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
-cats = json.loads((R / 'menu.json').read_text(encoding='utf-8'))['categorie']
+dati = json.loads((R / 'menu.json').read_text(encoding='utf-8'))
+cats = dati['categorie']
+iniziale = dati.get('apri_su', cats[0]['id'])
 tabs = body = ''
-for i, c in enumerate(cats):
-    a = ' active' if i == 0 else ''
+for c in cats:
+    a = ' active' if c['id'] == iniziale else ''
     tabs += f'<button class="menu-tab{a}" data-category="{c["id"]}">{e(c["nome"])}</button>'
     body += f'\n<div class="menu-category{a}" id="{c["id"]}"><div class="menu-grid">'
     for p in c['piatti']:

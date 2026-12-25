@@ -22,7 +22,7 @@
     --color-gold-light: #e8c864;
     --color-white: #f5f0e8;
     --color-white-pure: #ffffff;
-    --color-gray: #8a8a8a;
+    --color-gray: #bfb8ac;
     --color-gray-dark: #4a4a4a;
 
     /* Typography */
@@ -865,7 +865,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .menu-item-desc {
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     color: var(--color-gray);
     margin-bottom: var(--space-sm);
     line-height: 1.6;
@@ -894,7 +894,7 @@ h1, h2, h3, h4, h5, h6 {
 .menu-category-nota {
     text-align: center;
     font-style: italic;
-    color: var(--color-text-muted);
+    color: var(--color-gray);
     font-size: 0.85rem;
     margin-top: var(--space-md);
     padding-top: var(--space-sm);
@@ -1840,4 +1840,27 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (max-width: 640px) {
     .award-card { padding: 2.25rem 1.5rem 2rem; }
+}
+
+/* Contatti: orari, telefono, azioni */
+.contatti-item p { color: var(--color-gray); line-height: 1.6; }
+.contatti-item p a { color: var(--color-bronze-light); }
+.contatti-azioni { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.contatti-azioni .btn { margin-bottom: var(--space-sm); }
+
+/* Link recensioni Google */
+.pizza-feature-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.35rem 0;
+    color: var(--color-bronze-light);
+    font-size: 0.875rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.pizza-feature-link:hover { color: var(--color-gold-light); }
+
+/* Schede del menu su telefono: due per riga */
+@media (max-width: 480px) {
+    .menu-tabs { display: grid; grid-template-columns: 1fr 1fr; }
 }

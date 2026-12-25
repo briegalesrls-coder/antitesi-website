@@ -169,10 +169,13 @@ const DynamicMenu = {
         this.tabsContainer.innerHTML = '';
         this.container.innerHTML = '';
 
-        data.categorie.forEach((cat, i) => {
+        // Scheda aperta all'inizio: campo "apri_su" di menu.json (altrimenti la prima)
+        const iniziale = data.categorie.some(c => c.id === data.apri_su) ? data.apri_su : data.categorie[0].id;
+
+        data.categorie.forEach((cat) => {
             // Tab
             const btn = document.createElement('button');
-            btn.className = 'menu-tab' + (i === 0 ? ' active' : '');
+            btn.className = 'menu-tab' + (cat.id === iniziale ? ' active' : '');
             btn.dataset.category = cat.id;
             btn.textContent = cat.nome;
             btn.addEventListener('click', () => this.switchTab(btn));
@@ -180,7 +183,7 @@ const DynamicMenu = {
 
             // Category content
             const section = document.createElement('div');
-            section.className = 'menu-category' + (i === 0 ? ' active' : '');
+            section.className = 'menu-category' + (cat.id === iniziale ? ' active' : '');
             section.id = cat.id;
 
             const grid = document.createElement('div');
