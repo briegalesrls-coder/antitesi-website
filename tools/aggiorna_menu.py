@@ -15,7 +15,7 @@ for c in cats:
     tabs += f'<button class="menu-tab{a}" data-category="{c["id"]}">{e(c["nome"])}</button>'
     body += f'\n<div class="menu-category{a}" id="{c["id"]}"><div class="menu-grid">'
     for p in c['piatti']:
-        body += '\n<article class="menu-item">'
+        body += '\n<article class="menu-item' + ('' if p.get('immagine') else ' menu-item--testo') + '">'
         if p.get('immagine'):
             body += f'<div class="menu-item-image"><img src="assets/images/menu/{p["immagine"]}" alt="{e(p["nome"])}" loading="lazy"></div>'
         prezzo = p.get('nota_prezzo') or '€' + p['prezzo']

@@ -902,6 +902,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .menu-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
     text-align: center;
     margin-top: var(--space-lg);
 }
@@ -1801,10 +1805,26 @@ h1, h2, h3, h4, h5, h6 {
     background: radial-gradient(ellipse at center, rgba(184, 115, 51, 0.16), transparent 65%);
 }
 
+.award-heading {
+    margin-bottom: var(--space-md);
+    text-align: center;
+    color: var(--color-bronze);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+.award-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 500px));
+    justify-content: center;
+    gap: 1.5rem;
+}
+
 .award-card {
     position: relative;
-    max-width: 560px;
-    margin: 0 auto;
+    justify-content: center;
     padding: 2.75rem 2.5rem 2.25rem;
     display: flex;
     flex-direction: column;
@@ -1863,4 +1883,45 @@ h1, h2, h3, h4, h5, h6 {
 /* Schede del menu su telefono: due per riga */
 @media (max-width: 480px) {
     .menu-tabs { display: grid; grid-template-columns: 1fr 1fr; }
+}
+
+/* Riconoscimenti: scheda di solo testo */
+.award-card--testo { text-align: center; gap: 0.35rem; }
+.award-laurel { width: 96px; height: 96px; color: var(--color-gold); margin-bottom: 0.5rem; }
+.award-source { color: var(--color-bronze-light); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; }
+.award-title { color: var(--color-white); font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 3rem); line-height: 1.1; }
+.award-desc { color: var(--color-cognac-light); font-size: 0.95rem; }
+
+@media (max-width: 768px) {
+    .award-grid { grid-template-columns: minmax(0, 500px); gap: 1rem; }
+    .award-card--testo { padding-top: 1.75rem; padding-bottom: 1.75rem; }
+    .award-laurel { width: 72px; height: 72px; }
+}
+
+/* Schede del menu senza foto */
+.menu-item--testo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid rgba(184, 115, 51, 0.22);
+    background: linear-gradient(160deg, #272727, #1c1c1c);
+}
+.menu-item--testo::after {
+    content: '';
+    position: absolute;
+    right: -14px;
+    bottom: -20px;
+    width: 120px;
+    height: 136px;
+    background: url('assets/icons/logo.svg') center / contain no-repeat;
+    opacity: 0.07;
+    pointer-events: none;
+}
+.menu-item--testo .menu-item-content { position: relative; z-index: 1; }
+.menu-item--testo .menu-item-desc:last-child { margin-bottom: 0; }
+
+@media (max-width: 768px) {
+    .menu-item--testo .menu-item-content { padding: 1.25rem 1.5rem; }
+    .menu-item--testo::after { width: 80px; height: 90px; right: -10px; bottom: -14px; }
 }

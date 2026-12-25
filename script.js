@@ -212,7 +212,7 @@ const DynamicMenu = {
 
     createItem(piatto) {
         const article = document.createElement('article');
-        article.className = 'menu-item';
+        article.className = 'menu-item' + (piatto.immagine ? '' : ' menu-item--testo');
 
         let html = '';
 
