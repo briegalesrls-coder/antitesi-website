@@ -20,32 +20,114 @@
           "badge": []
         },
         {
-          "nome": "Supplì Pomodoro e Basilico",
-          "prezzo": "3.50",
-          "descrizione": "Pomodoro San Marzano DOP, parmigiano reggiano DOP 24 mesi, fior di latte a latte crudo, basilico",
+          "nome": "Radicchio e Gorgonzola",
+          "prezzo": "4.50",
+          "descrizione": "Radicchio rosso di Treviso, Montepulciano d'Abruzzo, gorgonzola dolce, parmigiano reggiano DOP 24 mesi",
           "immagine": null,
-          "badge": ["Vegetariano"]
+          "badge": [
+            "Vegetariano"
+          ]
         },
         {
-          "nome": "Supplì Asparago e Timo",
-          "prezzo": "4",
-          "descrizione": "Asparago verde, timo, punte di asparago al burro, fior di latte a latte crudo, parmigiano reggiano DOP 24 mesi",
+          "nome": "Supplì Zucca e Guanciale",
+          "prezzo": "4.50",
+          "descrizione": "Zucca mantovana, cipolla, paprika, guanciale \"Pork'n'Roll\", cuore di provola affumicata, zeste di arancia",
+          "immagine": "fritti/zuccaguanciale.jpg",
+          "badge": []
+        },
+        {
+          "nome": "Trancio di Focaccia Pugliese",
+          "prezzo": "4.50",
+          "descrizione": "Patate bianche, origano, pomodoro ciliegino, sale Maldon, olio evo \"Sabino Leone\"",
           "immagine": null,
-          "badge": ["Vegetariano"]
+          "badge": [
+            "Vegano"
+          ]
         },
         {
           "nome": "Chips Classica",
           "prezzo": "4",
           "descrizione": "",
           "immagine": null,
-          "badge": ["Vegano"]
+          "badge": [
+            "Vegano"
+          ]
         },
         {
-          "nome": "Chips Pepe Rosa e Lime",
+          "nome": "Chips Cacio e Pepe",
           "prezzo": "4.50",
           "descrizione": "",
           "immagine": null,
-          "badge": ["Vegano"]
+          "badge": [
+            "Vegetariano"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "innovazione",
+      "nome": "Innovazione",
+      "nota": "Opzione vegana disponibile: mozzarella Bio di anacardo e mandorle (+1€) · * prodotto congelato",
+      "piatti": [
+        {
+          "nome": "Radici",
+          "prezzo": "22",
+          "descrizione": "Salsa di topinambur al cartoccio con aromi e acqua di tartufo, fior di latte, topinambur arrosto, fonduta di pecorino, chips di topinambur, timo limone e tartufo nero*",
+          "immagine": null,
+          "badge": [
+            "Finalista Emergente Pizza 2026",
+            "Vegetariana"
+          ]
+        },
+        {
+          "nome": "Cuore Romano",
+          "prezzo": "17",
+          "descrizione": "Carciofi arrosto al vino, fior di latte a latte crudo, coratella, carciofo fritto, fonduta di pecorino, menta",
+          "immagine": null,
+          "badge": []
+        },
+        {
+          "nome": "Cenerentola",
+          "prezzo": "16",
+          "descrizione": "Vellutata di zucca mantovana, fior di latte a latte crudo, speck IGP riserva, zucca mantovana marinata, parmigiano reggiano DOP 24 mesi, rosmarino fritto",
+          "immagine": "innovazione/cenerentola.jpg",
+          "badge": []
+        },
+        {
+          "nome": "Cinque Formaggi",
+          "prezzo": "16",
+          "descrizione": "Mozzarella di bufala, fior di latte a latte crudo, blu di bufala, parmigiano reggiano DOP 24 mesi, provola affumicata, composta di cachi e mele, timo limone",
+          "immagine": "innovazione/cinqueformaggi.jpg",
+          "badge": [
+            "Vegetariana"
+          ]
+        },
+        {
+          "nome": "Dolce Domenica",
+          "prezzo": "17",
+          "descrizione": "Stracotto di manzo e cipolla alla genovese, provola affumicata, parmigiano reggiano DOP 24 mesi, basilico, pepe",
+          "immagine": "innovazione/dolce-domenica.jpg",
+          "badge": []
+        },
+        {
+          "nome": "Nel Bosco di Antitesi",
+          "prezzo": "16",
+          "descrizione": "Crema di porcini, fior di latte a latte crudo, pioppini arrosto, gialletto fritto, fonduta di taleggio DOP, prezzemolo",
+          "immagine": "innovazione/nel-bosco-di-antitesi.jpg",
+          "badge": [
+            "Vegetariana",
+            "Opzione vegana"
+          ]
+        },
+        {
+          "nome": "Castellana",
+          "prezzo": "15",
+          "descrizione": "Ramoracce ripassate con aglio e peperoncino, fior di latte a latte crudo, salsa aioli, patate gialle al burro, parmigiano reggiano DOP 24 mesi",
+          "immagine": null,
+          "badge": [
+            "Vegetariana",
+            "Opzione vegana"
+          ]
         }
       ]
     },
@@ -59,7 +141,10 @@
           "prezzo": "9",
           "descrizione": "Pomodoro San Marzano DOP, fior di latte a latte crudo, basilico, olio EVO",
           "immagine": "tradizione/margherita.jpg",
-          "badge": ["Vegetariana", "Vegano"]
+          "badge": [
+            "Vegetariana",
+            "Opzione vegana"
+          ]
         },
         {
           "nome": "Napoli",
@@ -73,19 +158,23 @@
           "prezzo": "10",
           "descrizione": "Pomodoro San Marzano DOP, basilico, provola affumicata, selezione di pepi Antitesi, olio EVO",
           "immagine": null,
-          "badge": ["Vegetariana"]
+          "badge": [
+            "Vegetariana"
+          ]
         },
         {
           "nome": "Bufala",
           "prezzo": "12",
           "descrizione": "Pomodoro San Marzano DOP, bufala, basilico, olio EVO",
           "immagine": null,
-          "badge": ["Vegetariana"]
+          "badge": [
+            "Vegetariana"
+          ]
         },
         {
           "nome": "Diavola",
           "prezzo": "12",
-          "descrizione": "Pomodoro San Marzano DOP, basilico, fior di latte a latte crudo, salame piccante, olive taggiasche",
+          "descrizione": "Pomodoro San Marzano DOP, basilico, fior di latte a latte crudo, spianata piccante, origano",
           "immagine": "tradizione/diavola.jpg",
           "badge": []
         },
@@ -108,70 +197,17 @@
           "prezzo": "11",
           "descrizione": "Pomodoro San Marzano DOP, fior di latte a latte crudo, funghi champignon",
           "immagine": null,
-          "badge": ["Vegetariana", "Vegano"]
+          "badge": [
+            "Vegetariana",
+            "Opzione vegana"
+          ]
         },
         {
-          "nome": "Fiori e Alici",
-          "prezzo": "12",
-          "descrizione": "Fiori di zucca, fior di latte a latte crudo, alici di Cetara",
+          "nome": "Patate e Salsiccia",
+          "prezzo": "13",
+          "descrizione": "Patate gialle al burro, salsiccia paesana, fior di latte a latte crudo, rosmarino fritto",
           "immagine": null,
           "badge": []
-        }
-      ]
-    },
-    {
-      "id": "innovazione",
-      "nome": "Innovazione",
-      "nota": "Opzione vegana disponibile: mozzarella Bio di anacardo e mandorle (+1€)",
-      "piatti": [
-        {
-          "nome": "Treccia",
-          "prezzo": "14",
-          "descrizione": "Pomodoro San Marzano DOP, treccia di bufala, basilico, parmigiano Reggiano DOP 24 mesi",
-          "immagine": null,
-          "badge": ["Vegetariana"]
-        },
-        {
-          "nome": "Castelli Romani",
-          "prezzo": "16",
-          "descrizione": "Provola affumicata, basilico, porchetta di Ariccia I.G.P, salsa di nespole, finocchietto, mandorle",
-          "immagine": null,
-          "badge": []
-        },
-        {
-          "nome": "Capriccio(sa) di Antitesi",
-          "prezzo": "16",
-          "descrizione": "Fior di latte a latte crudo, prosciutto cotto affumicato \"Pork'n'Roll\", basilico, tuorlo marinato, pomodorini confit, terra di olive nere, funghi champignon",
-          "immagine": null,
-          "badge": []
-        },
-        {
-          "nome": "Arianna in Wonderland",
-          "prezzo": "15",
-          "descrizione": "Passata di pomodoro giallo, salsiccia paesana, fior di latte a latte crudo, parmigiano reggiano DOP 24 mesi, basilico, ricotta, lime, prezzemolo fritto",
-          "immagine": null,
-          "badge": []
-        },
-        {
-          "nome": "Asparago Supreme",
-          "prezzo": "16",
-          "descrizione": "Crema di asparago, fior di latte a latte crudo, punte di asparago, fiori di zucca, salsa di asparago e scalogno, mandorle",
-          "immagine": null,
-          "badge": ["Vegano"]
-        },
-        {
-          "nome": "Romana Anni 80",
-          "prezzo": "15",
-          "descrizione": "Pomodoro San Marzano DOP, treccia di bufala, origano, olive taggiasche, alici di Cetara, battuto romano, terra di capperi",
-          "immagine": null,
-          "badge": []
-        },
-        {
-          "nome": "Tropeana",
-          "prezzo": "15",
-          "descrizione": "Cipolla rossa caramellata, bufala, basilico, olive taggiasche, gel di cipolla rossa, cipolla di Tropea IGP in osmosi",
-          "immagine": null,
-          "badge": ["Vegetariana", "Vegano"]
         }
       ]
     },
@@ -186,12 +222,21 @@
           "nota_prezzo": "€6 spicchio · €30 intera",
           "descrizione": "Trancio di pizza dolce, namelaka di cioccolato bianco, crema inglese alla gianduia, gel di lamponi, nocciole tostate, lamponi, menta",
           "immagine": "dolci/pizza_dolce.jpg",
-          "badge": ["Premiato"]
+          "badge": [
+            "Premiato"
+          ]
+        },
+        {
+          "nome": "Maritozzo di Antitesi",
+          "prezzo": "6",
+          "descrizione": "Pan brioche fatto in casa, vaniglia, arancia, panna montata e zucchero a velo",
+          "immagine": null,
+          "badge": []
         },
         {
           "nome": "Brownie",
           "prezzo": "6.50",
-          "descrizione": "Brownie cioccolato e nocciole con panna montata e lamponi",
+          "descrizione": "Brownie cioccolato e nocciole con panna montata e gel di arancia",
           "immagine": "dolci/brownie.jpg",
           "badge": []
         },
@@ -203,7 +248,7 @@
           "badge": []
         },
         {
-          "nome": "Cheesecake Mango e Passion Fruit",
+          "nome": "Cheesecake Caramello Salato e Arachidi",
           "prezzo": "6.50",
           "descrizione": "",
           "immagine": "dolci/cheescake.jpg",

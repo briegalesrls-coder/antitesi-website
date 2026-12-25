@@ -235,7 +235,7 @@ const DynamicMenu = {
             piatto.badge.forEach(b => {
                 let cls = 'menu-item-badge';
                 if (b === 'Piccante') cls += ' menu-item-badge--spicy';
-                if (b === 'Premiato') cls += ' menu-item-badge--signature';
+                if (b === 'Premiato' || b.startsWith('Finalista')) cls += ' menu-item-badge--signature';
                 html += `<span class="${cls}">${b}</span>`;
             });
         }
