@@ -1925,3 +1925,19 @@ h1, h2, h3, h4, h5, h6 {
     .menu-item--testo .menu-item-content { padding: 1.25rem 1.5rem; }
     .menu-item--testo::after { width: 80px; height: 90px; right: -10px; bottom: -14px; }
 }
+
+/* Telefono: meno vuoto tra le sezioni */
+@media (max-width: 768px) {
+    .section { padding: 3rem 0; }
+    .section-header { margin-bottom: 1.75rem; }
+    .award { padding: 2.5rem var(--space-sm); }
+    .award-heading { margin-bottom: 1.25rem; }
+    .menu-tabs { margin-bottom: 1.5rem; }
+    .menu-grid { gap: 1rem; }
+    .menu-footer { margin-top: 1.5rem; }
+    .filosofia-content, .pizza-content, .contatti-content { gap: 2rem; }
+    .pizza-features { gap: 0.25rem; }
+    .pizza-feature { padding: 1rem var(--space-sm); }
+    .locale-eventi { margin-top: 0; padding: var(--space-sm) var(--space-sm) 0; }
+    .locale-eventi p { line-height: 1.6; }
+}
